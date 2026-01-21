@@ -20,7 +20,7 @@ export default function Header() {
               className="flex items-center header-button font-extrabold text-2xl m-1"
             >
               <Image
-                src="/icons/logo.svg"
+                src="/icons/aws.svg"
                 width={40}
                 height={40}
                 alt={`${APP_NAME} Logo`}
